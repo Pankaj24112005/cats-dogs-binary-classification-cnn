@@ -1,0 +1,6 @@
+﻿Binary Image Classification.pdf
+*.pdf
+*.pth
+PetImages/
+__pycache__/
+.ipynb_checkpoints/
